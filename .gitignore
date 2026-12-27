@@ -179,3 +179,33 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+ VS Code & Local Settings
+.vscode/
+
+# Secrets & API Keys
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# Large Data & ML Models
+*.csv
+*.parquet
+*.xlsx
+*.db
+*.sqlite3
+*.h5
+*.pkl
+*.pt
+*.pth
+*.onnx
+data/
+datasets/
+models/
+checkpoints/
+
+# OS Files
+.DS_Store
+Thumbs.db
